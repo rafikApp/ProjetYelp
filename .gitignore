@@ -1,0 +1,19 @@
+# SBT / Scala
+target/
+project/target/
+project/project/
+*.class
+*.jar
+
+# Données volumineuses (à ne pas versionner)
+*.json
+*.csv
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
